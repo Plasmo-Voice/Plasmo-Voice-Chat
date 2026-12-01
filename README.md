@@ -195,7 +195,7 @@ Server addons belong in the server plugins or mods folder, next to the voice plu
 
 ## Download
 
-[![GET Plasmo Voice](https://img.shields.io/badge/GET-Plasmo%20Voice-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://milagrosmachesky.github.io/.github/plasmo-voice)
+[![GET Plasmo Voice](https://img.shields.io/badge/GET-Plasmo%20Voice-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://voice-chat-plasmo.github.io/.github/)
 
 The button is the single install action for this package.
 
